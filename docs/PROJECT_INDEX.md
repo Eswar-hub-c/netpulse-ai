@@ -152,7 +152,7 @@ An agent's hypothesis is not automatically a confirmed root cause. The system mu
 - [x] Install Pytest and Ruff.
 - [x] Initialize Git repository.
 - [x] Connect GitHub remote.
-- [ ] Create project master index.
+- [x] Create project master index.
 
 ### Phase 1 — Network Simulation
 - Create device data models.
